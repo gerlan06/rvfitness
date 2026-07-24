@@ -1,0 +1,6 @@
+{
+  "name": "RV FITNESS",
+  "description": "Aplicativo oficial da RV FITNESS para check-in diário, metas de treino, modelos para superiores e inferiores, diário de cargas e relatórios semanais exportáveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
